@@ -51,3 +51,38 @@ Creation OS is a standalone creation workflow/coordinator that people and other 
 ## Native Imagination Forge, separate product (2026-10-31)
 
 Sibling MGR-3D-FORGE now has executable CPU original creature mesh generation and morphing, and an *uninstalled* optional generative neural-model candidate registry. An earlier creature GLB (1 mesh, 2,528 faces, 5 materials, no rig) was imported independently; Forge has since added a locally verified 19-bone, 3,840 weighted-vertex, animated, independently reimported creature GLB, but artistic fidelity remains rough and unapproved and is NOT artistically approved. Creation OS should only coordinate that existing standalone Forge service for cross-factory projects, not copy its model/asset vault or force its dependency. See Forge `docs/IMAGINATION-FORGE-ROADMAP.md`.
+
+
+## Shared API/MCP connector resume update — 2026-11-08
+
+Documentation-only integration plan. Source baseline: `f43edeaee747557262cd65f68b965d67f773b83f`. Review branch: `docs/mgr-connector-handoff-2026-11-08`. Existing content above is preserved. This update does not deploy, enable a connector, change credentials or certify live connectivity.
+
+### Verified inspection and existing ownership
+
+The existing handoff records local tests and open standalone/hosted acceptance. `src/api/service.ts` has executeObjective(key, plan), canonical plan hashing and an IdempotencyStore around ObjectiveOrchestrator. That class is not itself proof of a deployed authenticated HTTP service or durable cross-process idempotency.
+
+### Work on this application's side
+
+1. Reuse objective orchestration, approvals, budgets, checkpoints and factory registry. Confirm the existing transport/bootstrap and persistence before adding a thin authenticated service boundary; do not rebuild the engine.
+2. Bind actor/tenant/project and exact objective digest at admission; preserve domain lifecycle and durable retry/status/cancellation. Verify idempotency survives service restart and rejects key reuse with changed plan.
+3. For a multi-factory objective, call actual domain workers and retain their evidence/artifact hashes. MediaFactory blockers must remain blockers until real provider output and independent verification exist.
+4. Do not force standalone Forge jobs through Creation OS or duplicate Forge assets, jobs or vault. Creation OS coordinates only when the objective actually spans factories.
+
+### Work on the shared MGR-API-MCP side
+
+1. Reconcile current MGR-API-MCP Creation client/tools and hosted startup before claiming registration/configuration. Wire only the verified service/auth contract; source support is not deployed connectivity.
+2. Map objective submit/status/cancel and receipt semantics with least privilege and exact approval where needed. Gate unavailable factories explicitly rather than silently substituting fake success.
+
+Use one versioned capability contract: capability ID/schema version, authenticated actor/tenant/resource scope, request/trace ID, bounded deadline, typed domain payload and authoritative result/evidence. Mutation lanes additionally need exact approval where required, stable idempotency key plus canonical input digest, and status/readback before retrying an unknown outcome. Capability discovery is not permission. Endpoint/secret configuration is operator-controlled, never an arbitrary caller-supplied proxy destination.
+
+### Next acceptance gate and limits
+
+Prove a real two-factory objective with authentic domain receipts, wrong-tenant denial, missing approval, budget exhaustion, duplicate/changed key, restart, partial failure, cancellation and timeout-after-commit reconciliation. Keep local test totals historical until rerun.
+
+This pass inspected committed source/documents and checks preservation/readback of the documentation change only. It did not execute product tests, contact live domain services, deploy, or promote any existing completion-ledger status. At resume, reconcile fresh HEAD, active implementation branches and local work before coding; preserve unrelated concurrent changes. Historical proofs remain valid only for their recorded source/runtime scope. Readiness must distinguish source implementation, local test, real integration and live/owner acceptance.
+
+### Source pointers at the inspected baseline
+
+- [HANDOFF.md](https://github.com/tdmboyd-dev/MGR-CREATE-Os/blob/f43edeaee747557262cd65f68b965d67f773b83f/HANDOFF.md)
+- [src/api/service.ts](https://github.com/tdmboyd-dev/MGR-CREATE-Os/blob/f43edeaee747557262cd65f68b965d67f773b83f/src/api/service.ts)
+- [docs/CREATION-OS-ENGINEERING-HANDBOOK.md](https://github.com/tdmboyd-dev/MGR-CREATE-Os/blob/f43edeaee747557262cd65f68b965d67f773b83f/docs/CREATION-OS-ENGINEERING-HANDBOOK.md)
