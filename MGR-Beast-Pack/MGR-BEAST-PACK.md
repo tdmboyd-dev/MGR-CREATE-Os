@@ -1,3 +1,5 @@
+> **Effective 2026-11-30 — mandatory first read: [MGR RELEASE FIRST v2.0](RELEASE-FIRST.md).** The release-first amendment controls execution priority, scope, evidence, delivery and hosting; this complete historical research/build doctrine remains available and binding wherever compatible. Do not let recursive research, task quotas or optional improvements delay a scoped release.
+
 # MGR BEAST PACK
 
 ## Universal Autonomous Research → Design → Build → Break → Repair → Verify Operating System
