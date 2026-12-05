@@ -1,0 +1,23 @@
+{
+  "scope": "Source-specific disposable Tevin/Creation OS/Create Loco/actual Chrome HTTP restart/download qualification; no canonical or whole studio acceptance.",
+  "testedCreationRevision": "cf33f221c1ab27f20aa649b67fdd212139bc82f2",
+  "testedCreateLocoRevision": "709bc17e2dd308b061f44700e3572dfabbe51536",
+  "tevinProofRevision": "0e682d8a126868be87a027912cbd5aeffc2a21c4",
+  "evidenceUrl": "https://github.com/tdmboyd-dev/MGR-Reign/tree/0e682d8a126868be87a027912cbd5aeffc2a21c4/evidence/creation-reconstruction-download-20261205",
+  "selectedTests": 2,
+  "passed": 2,
+  "failed": 0,
+  "skipped": 0,
+  "artifactPreservingRunAlsoPassed": true,
+  "browserVersion": "158.0.8127.108",
+  "pngDimensions": [
+    1600,
+    1200
+  ],
+  "modelResponses": "injected",
+  "realProviderCalls": 0,
+  "canonicalChanged": false,
+  "fullProductAcceptance": false,
+  "nativeUnknownsRetried": false,
+  "artifacts": "Only test-owned generated HTML/PNG and sanitized hash receipts are in the ONE evidence; no duplicate producer/vault or private runtime export."
+}

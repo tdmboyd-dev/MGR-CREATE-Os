@@ -1,3 +1,9 @@
+## Current Tevin studio Web qualification — December 5, 2026
+
+Protected Tevin HTML/PNG delivery and disposable normal registration are implemented and requalified on Creationcf33/CreateLoco709/Tevin0e682d8a. Actual supervised Chrome, saved original artifacts, SQLite restart, wrong-owner/ref/bundle/source/screenshot refusals pass2selectedtests, repeated2/2with inspected1600x1200PNG evidence. The conversation model is injected; canonical owner/runtime and nativeUNKNOWNs untouched. [Exact source, scope and canonical artifact evidence](evidence/tevin-studio-readback-20261205/REPORT.md).
+
+This supersedes earlier missing-HTTP/disposable-registration instructions only for the approved one-route/one-viewport structured-reference path. Everyday activation/live model/user UI, broader reconstruction and full factory/hosted/production requirements remain open. Creation is a twelve-family studio coordinator; Create Loco is its distinct reconstruction specialist. A library factory registration is not finished output capability or an executable hosted/MCP endpoint. Original requirements/evidence retained, no whole-product percentage.
+
 ## Durable project runtime and reusable native adapter — November1,2026
 
 Public opt-in createCreationOS(projectRuntime) now uses the existing canonical SQL run/stage/events schema, actor-bound exact plans, producer/revision-fenced checkpoints and original graph scheduler. Reusable owner workflow factories cannot approve themselves; original ONE/API/native custody remains. Typecheck/full220/220pass (44new included), actual child-process/WAL recovery and separate real public-bootstrap Forge+document/unknown-reply/four-host-reopen qualification. [Exact source, failures, compatibility and unfinished integration](evidence/durable-projects-2026-11-01/REPORT.md).

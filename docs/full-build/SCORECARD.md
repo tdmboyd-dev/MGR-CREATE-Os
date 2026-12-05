@@ -1,8 +1,14 @@
+## Current Tevin studio Web qualification — December 5, 2026
+
+Protected Tevin HTML/PNG delivery and disposable normal registration are implemented and requalified on Creationcf33/CreateLoco709/Tevin0e682d8a. Actual supervised Chrome, saved original artifacts, SQLite restart, wrong-owner/ref/bundle/source/screenshot refusals pass2selectedtests, repeated2/2with inspected1600x1200PNG evidence. The conversation model is injected; canonical owner/runtime and nativeUNKNOWNs untouched. [Exact source, scope and canonical artifact evidence](../../evidence/tevin-studio-readback-20261205/REPORT.md).
+
+This supersedes earlier missing-HTTP/disposable-registration instructions only for the approved one-route/one-viewport structured-reference path. Everyday activation/live model/user UI, broader reconstruction and full factory/hosted/production requirements remain open. Creation is a twelve-family studio coordinator; Create Loco is its distinct reconstruction specialist. A library factory registration is not finished output capability or an executable hosted/MCP endpoint. Original requirements/evidence retained, no whole-product percentage.
+
 ## Create Loco reconstruction adapter
 
-The durable project service can now read HTML or PNG bytes through the configured Web producer for an artifact reference listed in the original successful stage. The producer verifies its saved bundle hash and scope. The cross-repo Chrome test reopened both formats after restarting Creation OS and rejected an unrelated reference. Tevin's authenticated HTTP delivery and normal owner registration remain open.
+The durable project service can now read HTML or PNG bytes through the configured Web producer for an artifact reference listed in the original successful stage. The producer verifies its saved bundle hash and scope. The cross-repo Chrome test reopened both formats after restarting Creation OS and rejected an unrelated reference. Current protected Tevin HTTP readback and disposable normal registration are qualified above; everyday activation and wider studio acceptance remain open.
 
-The durable project service now exposes a read-only stage result keyed by run, stage and original request. The SQLite restart test read the original evidence through this method and rejected a wrong request and a different actor. Type checking and all 291 tests passed. Tevin transport wiring and authenticated retrieval of producer artifact bytes remain open.
+The durable project service now exposes a read-only stage result keyed by run, stage and original request. The SQLite restart test read the original evidence through this method and rejected a wrong request and a different actor. Type checking and all 291 tests passed. Current protected Tevin stage-result and artifact-byte routes are qualified above; broader consumer/UI/live acceptance remains open.
 
 The Web Factory can now reconcile an interrupted job through the configured transport's read-only result lookup. It passes the original scoped request, applies the same result checks as execution and stays unknown while no settled result is available. The SQLite test recovered a settled result after restart with no additional execution. Type checking and all 291 local tests passed. The production producer must still implement this lookup and authenticated byte readback.
 

@@ -1,3 +1,9 @@
+## Current Tevin studio Web qualification — December 5, 2026
+
+Protected Tevin HTML/PNG delivery and disposable normal registration are implemented and requalified on Creationcf33/CreateLoco709/Tevin0e682d8a. Actual supervised Chrome, saved original artifacts, SQLite restart, wrong-owner/ref/bundle/source/screenshot refusals pass2selectedtests, repeated2/2with inspected1600x1200PNG evidence. The conversation model is injected; canonical owner/runtime and nativeUNKNOWNs untouched. [Exact source, scope and canonical artifact evidence](../evidence/tevin-studio-readback-20261205/REPORT.md).
+
+This supersedes earlier missing-HTTP/disposable-registration instructions only for the approved one-route/one-viewport structured-reference path. Everyday activation/live model/user UI, broader reconstruction and full factory/hosted/production requirements remain open. Creation is a twelve-family studio coordinator; Create Loco is its distinct reconstruction specialist. A library factory registration is not finished output capability or an executable hosted/MCP endpoint. Original requirements/evidence retained, no whole-product percentage.
+
 # MGR Creation OS — Repo-Based Engineering Handbook and Forge Connection
 
 **Audited baseline**: main dcf3b7490a584d1701ac7c7b2f60cd452627519a (2026-10-31). The existing HANDOFF.md is the ONE living product resume authority. This handbook is a source-based how-to and architecture navigator, not a duplicate current status ledger and not a plan to move Forge inside Creation OS.
